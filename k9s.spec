@@ -79,6 +79,8 @@ install -D -m 0755 %{_builddir}/%{name}-%{version}/execs/%{name} "%{buildroot}/%
 * Sun Dec 06 2026 Emanuele Ciurleo <emanuele@ciurleo.com> - 0.60.0
 - Build of version 0.60.0 - changes here https://github.com/derailed/k9s/releases/tag/v0.60.0
 
+* Sun Dec 06 2026 Emanuele Ciurleo <emanuele@ciurleo.com> - 0.60.0
+- Build of version 0.60.0 - changes here https://github.com/derailed/k9s/releases/tag/v0.60.0
 * Wed Aug 05 2026 Emanuele Ciurleo <emanuele@ciurleo.com> - 0.51.0
 - Build of version 0.51.0 - changes here https://github.com/derailed/k9s/releases/tag/v0.51.0
 * Sat Jun 06 2026 Emanuele Ciurleo <emanuele@ciurleo.com> - 0.51.0
